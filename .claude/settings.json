@@ -2,7 +2,13 @@
   "permissions": {
     "allow": [
       "Skill(claude-api)",
-      "Bash(uv --version)"
+      "Bash(uv --version)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/pip list *)",
+      "Bash(curl -sSfL -o src/jobagent/web/static/htmx.min.js \"https://unpkg.com/htmx.org@2/dist/htmx.min.js\")",
+      "Bash(.venv/bin/pytest -q)",
+      "Bash(git status *)"
     ]
   }
 }

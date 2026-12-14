@@ -144,7 +144,7 @@ Szczegóły:
 
 ## 10. Technologia
 
-- **Python 3.12+**, zarządzanie projektem przez `uv`.
+- **Python 3.12+**, wbudowane środowisko `venv` i `pip`, zależności w `pyproject.toml` (bez dodatkowych narzędzi typu `uv`).
 - **Serwer i interfejs:** FastAPI + szablony Jinja2 + HTMX (interaktywność bez osobnego frontendu w JS).
 - **Baza:** SQLite przez SQLModel / SQLAlchemy.
 - **Pobieranie danych:** `httpx` (asynchronicznie, z limitem równoległości) i `selectolax` do HTML-a.
@@ -156,7 +156,7 @@ Szczegóły:
 
 ## 11. Etapy budowy
 
-1. **Szkielet:** projekt `uv`, FastAPI, SQLite, model danych (oferta, firma, źródło, profil, benchmark, mail, zużycie AI), strona startowa.
+1. **Szkielet:** projekt Pythona (`venv`), FastAPI, SQLite, model danych (oferta, firma, źródło, profil, benchmark, mail, zużycie AI), strona startowa.
 2. **Oferty:** adaptery JustJoin.it i NoFluffJobs, wspólny format, deduplikacja, lista ofert z filtrami.
 3. **Profil:** formularz profilu, potem wywiad z AI i import CV, licznik i limit kosztów AI.
 4. **Ranking:** wynik dopasowania z rozbiciem, oznaczanie trafności.

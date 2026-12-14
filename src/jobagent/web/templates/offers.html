@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Oferty · Find Work Agent{% endblock %}
+{% block content %}
+<h1>Oferty</h1>
+<p class="muted">W bazie: {{ total }} ofert.</p>
+
+{% if offers %}
+<table class="list">
+  <thead>
+    <tr><th>Stanowisko</th><th>Firma</th><th>Lokalizacja</th><th>Tryb</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    {% for offer in offers %}
+    <tr>
+      <td>{{ offer.title }}</td>
+      <td>{{ offer.company_name }}</td>
+      <td>{{ offer.locations | join(", ") }}</td>
+      <td>{{ offer.work_mode or "" }}</td>
+      <td>{{ offer.status }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div class="empty">
+  <p>Brak ofert.</p>
+  <p class="muted">Pobieranie ofert z JustJoin.it i NoFluffJobs powstanie w etapie 2.</p>
+</div>
+{% endif %}
+{% endblock %}

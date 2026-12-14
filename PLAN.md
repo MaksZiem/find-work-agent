@@ -32,19 +32,19 @@ find-work-agent/
 ## Etap 0: przygotowanie
 
 - [ ] Pierwszy commit z zamysłem i planem
-- [ ] `.gitignore`: `data/`, `.env`, `.venv/`
-- [ ] Instalacja `uv` (`brew install uv`) — **Ty**
+- [x] `.gitignore`: `data/`, `.env`, `.venv/`
+- [x] Środowisko: wbudowany `venv` (bez instalowania `uv`)
 - [ ] Klucz Claude API w `.env` — **Ty**, potrzebny dopiero w etapie 3
 
 ## Etap 1: szkielet
 
-**Gotowe, gdy:** `uv run jobagent` otwiera w przeglądarce stronę z nawigacją i pustą listą ofert.
+**Gotowe, gdy:** `.venv/bin/jobagent` otwiera w przeglądarce stronę z nawigacją i pustą listą ofert.
 
-- [ ] `pyproject.toml`: FastAPI, Uvicorn, Jinja2, SQLModel, httpx, selectolax, pdfplumber, anthropic, pytest
-- [ ] Układ strony z HTMX; zakładki: Oferty, Firmy, Profil, Benchmark, Ustawienia
-- [ ] SQLite i pierwsze modele: oferta, źródło oferty, firma, ustawienia
-- [ ] Strona ustawień (na razie: miasta, limit AI)
-- [ ] Pierwszy test i komenda do uruchamiania testów
+- [x] `pyproject.toml`: FastAPI, Uvicorn, Jinja2, SQLModel, httpx, selectolax, pdfplumber, anthropic, pytest
+- [x] Układ strony z HTMX; zakładki: Oferty, Firmy, Profil, Benchmark, Ustawienia
+- [x] SQLite i pierwsze modele: oferta, źródło oferty, firma, ustawienia
+- [x] Strona ustawień (na razie: miasta, limit AI)
+- [x] Pierwszy test i komenda do uruchamiania testów (instrukcja w [README.md](README.md))
 
 ## Etap 2: oferty z JustJoin.it i NoFluffJobs
 
@@ -132,7 +132,6 @@ find-work-agent/
 
 | Co | Kiedy |
 |---|---|
-| Instalacja `uv` | przed etapem 1 |
 | Klucz Claude API i miesięczny limit | przed etapem 3 |
 | CV w PDF | etap 3 |
 | Klucz Google Places API (konto Google Cloud z płatnością) | przed etapem 7 |

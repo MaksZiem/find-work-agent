@@ -1,0 +1,18 @@
+# Dane lokalne: baza SQLite, CV, cache pobranych stron
+data/
+
+# Klucze API
+.env
+
+# Środowisko Pythona
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Lokalne ustawienia Claude Code
+.claude/settings.local.json
+
+# macOS
+.DS_Store
